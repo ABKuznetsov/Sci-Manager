@@ -1,5 +1,7 @@
 # Sci Manager
 
+## [Download Sci Manager for Windows x64](https://github.com/ABKuznetsov/Sci-Manager/releases/download/v0.1.0-beta.1/SciManager-Setup-x64.exe)
+
 Sci Manager installs and updates scientific applications and prepares their Python environments. The store shows installed and available applications and libraries. Tester mode lets you try an installation with an empty Sci folder and restore your working setup afterwards.
 
 Open [GitHub Releases](https://github.com/ABKuznetsov/Sci-Manager/releases) and choose the file for your platform. On Windows x64, `SciManager-Setup-x64.exe` installs to `C:\Program Files\Sci Manager` by default and offers the offline bundle. Use `SciManager.exe` for portable use.
